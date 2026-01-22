@@ -1,0 +1,18 @@
+#!/Users/nikhilabraham/dev/move-mouse/venv/bin/python
+
+import pyautogui
+import random
+import time
+
+T_LOWER, T_UPPER = 60,600
+
+while(True):
+	x_rand = random.randint(0, pyautogui.size().width)
+	y_rand = random.randint(0, pyautogui.size().height)
+	time_rand = random.uniform(T_LOWER, T_UPPER)	
+
+	print(f'Waiting {time_rand}s, Next cords: ({x_rand},{y_rand})')
+
+	pyautogui.moveTo(x_rand, y_rand)
+	
+	time.sleep(time_rand)
